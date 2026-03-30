@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aura Noir — Luxury Fragrance. Rare scents crafted for those who demand distinction.">
+  <title>Aura Noir | Luxury Fragrance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ════ NAVBAR ════ -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">Aura<span>Noir</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="product.html">Shop</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="cart-btn" aria-label="Open Cart">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M6 2 3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <path d="M16 10a4 4 0 01-8 0"/>
+        </svg>
+        <span class="btn-text">Cart</span>
+        <span class="cart-count" style="display:none">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="product.html">Shop</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#faq">FAQ</a>
+  <a href="#contact">Contact</a>
+</div>
+
+
+<!-- ════ HERO SLIDER ════ -->
+<section class="hero" id="home">
+  <div class="hero-slides">
+
+    <div class="slide">
+      <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1616604329760-5b0e9bcf3dd6?w=1600&q=85')"></div>
+      <div class="slide-overlay"></div>
+      <div class="container">
+        <div class="slide-content">
+          <span class="slide-label">New Collection 2025</span>
+          <h1 class="slide-title">The Art of<br><em>Rare Scent</em></h1>
+          <p class="slide-text">Handcrafted with the world's most precious ingredients. Each fragrance tells a story only you can wear.</p>
+          <div class="slide-actions">
+            <a href="product.html" class="btn btn-primary">Shop Now</a>
+            <a href="#featured" class="btn btn-outline">Explore</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide">
+      <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1557170334-a9632e77c6e4?w=1600&q=85')"></div>
+      <div class="slide-overlay"></div>
+      <div class="container">
+        <div class="slide-content">
+          <span class="slide-label">Bestseller</span>
+          <h1 class="slide-title">Scents That<br><em>Define You</em></h1>
+          <p class="slide-text">Luxury is not a price tag — it's an experience. Discover fragrances that become part of who you are.</p>
+          <div class="slide-actions">
+            <a href="product.html" class="btn btn-primary">Shop Now</a>
+            <a href="#why" class="btn btn-outline">Why Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide">
+      <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1563170352-f67b4ee66e5a?w=1600&q=85')"></div>
+      <div class="slide-overlay"></div>
+      <div class="container">
+        <div class="slide-content">
+          <span class="slide-label">Limited Edition</span>
+          <h1 class="slide-title">Born for the<br><em>Bold &amp; Beautiful</em></h1>
+          <p class="slide-text">Limited-edition bottles. Timeless formulas. Order now before your scent runs out.</p>
+          <div class="slide-actions">
+            <a href="product.html" class="btn btn-primary">Order Now</a>
+            <a href="#offer" class="btn btn-outline">See Offers</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="hero-controls">
+    <div class="slider-dots">
+      <button class="dot active"></button>
+      <button class="dot"></button>
+      <button class="dot"></button>
+    </div>
+    <div class="slider-arrows">
+      <button class="arrow-btn" id="slide-prev" aria-label="Previous">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <button class="arrow-btn" id="slide-next" aria-label="Next">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">Scroll</div>
+</section>
+
+
+<!-- ════ FEATURED PRODUCTS ════ -->
+<section class="section featured" id="featured">
+  <div class="container">
+    <div class="featured-header">
+      <div>
+        <span class="section-label" data-aos="fade-up">Our Collection</span>
+        <h2 class="section-title" data-aos="fade-up" data-aos-delay="80">Signature <span>Fragrances</span></h2>
+        <div class="divider" data-aos="fade-up" data-aos-delay="120"></div>
+      </div>
+      <a href="product.html" class="btn btn-outline" data-aos="fade-up" data-aos-delay="160">View All &rarr;</a>
+    </div>
+    <div class="products-grid" id="featured-grid"><!-- Rendered by JS --></div>
+  </div>
+</section>
+
+
+<!-- ════ OFFER / COUNTDOWN ════ -->
+<section class="offer-section" id="offer">
+  <div class="container">
+    <div class="offer-inner">
+
+      <div class="offer-tag" data-aos="fade-down">
+        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z"/>
+          <line x1="7" y1="7" x2="7.01" y2="7"/>
+        </svg>
+        Limited Time Offer
+      </div>
+
+      <h2 class="offer-title" data-aos="fade-up">Limited Offer <span>Ends Soon</span><br>Up to 30% Off</h2>
+
+      <div class="countdown" data-aos="zoom-in" data-aos-delay="100">
+        <div class="countdown-item">
+          <div class="countdown-num" id="cd-days">00</div>
+          <div class="countdown-label">Days</div>
+        </div>
+        <span class="countdown-sep">:</span>
+        <div class="countdown-item">
+          <div class="countdown-num" id="cd-hours">00</div>
+          <div class="countdown-label">Hours</div>
+        </div>
+        <span class="countdown-sep">:</span>
+        <div class="countdown-item">
+          <div class="countdown-num" id="cd-mins">00</div>
+          <div class="countdown-label">Minutes</div>
+        </div>
+        <span class="countdown-sep">:</span>
+        <div class="countdown-item">
+          <div class="countdown-num" id="cd-secs">00</div>
+          <div class="countdown-label">Seconds</div>
+        </div>
+      </div>
+
+      <a href="product.html" class="btn btn-primary" data-aos="fade-up" data-aos-delay="150">Claim Offer Now</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════ WHY CHOOSE US ════ -->
+<section class="section why-section" id="why">
+  <div class="container">
+    <div class="text-center">
+      <span class="section-label" data-aos="fade-up">Why Aura Noir</span>
+      <h2 class="section-title" data-aos="fade-up" data-aos-delay="80">The <span>Difference</span> is in the Detail</h2>
+      <div class="divider" data-aos="fade-up" data-aos-delay="120"></div>
+    </div>
+
+    <div class="benefits-grid">
+      <div class="benefit-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="benefit-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3 class="benefit-title">100% Authentic</h3>
+        <p class="benefit-text">Every bottle is sourced directly from certified luxury perfumers. No counterfeits. No compromise. Only the genuine article.</p>
+      </div>
+
+      <div class="benefit-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="benefit-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <h3 class="benefit-title">Fast Delivery</h3>
+        <p class="benefit-text">Receive your order within 2 days of payment confirmation. Nationwide delivery available across Nigeria.</p>
+      </div>
+
+      <div class="benefit-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="benefit-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+        </div>
+        <h3 class="benefit-title">Curated Selection</h3>
+        <p class="benefit-text">Every fragrance is handpicked by our expert panel. Only scents that meet our uncompromising standard of luxury.</p>
+      </div>
+
+      <div class="benefit-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="benefit-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+        </div>
+        <h3 class="benefit-title">5000+ Happy Clients</h3>
+        <p class="benefit-text">Thousands of Nigerians trust Aura Noir for their luxury fragrance needs. Join our growing family of scent connoisseurs.</p>
+      </div>
+    </div>
+
+    <div class="why-cta" data-aos="fade-up" data-aos-delay="100">
+      <a href="product.html" class="btn btn-primary">Shop Our Collection</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════ CLIENT REVIEWS ════ -->
+<section class="section reviews-section" id="reviews">
+  <div class="container">
+
+    <div class="text-center">
+      <span class="section-label" data-aos="fade-up">Testimonials</span>
+      <h2 class="section-title" data-aos="fade-up" data-aos-delay="80">What Our <span>Clients</span> Say</h2>
+      <div class="divider" data-aos="fade-up" data-aos-delay="120"></div>
+      <p class="reviews-sub" data-aos="fade-up" data-aos-delay="150">Over 5,000 happy customers across Nigeria. Here is what they are saying.</p>
+    </div>
+
+    <div class="reviews-grid">
+
+      <div class="review-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">"I ordered Midnight Oud and I haven't stopped getting compliments since. People ask me what I'm wearing everywhere I go. Aura Noir is on another level!"</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background:linear-gradient(135deg,#c9a96e,#a8844f)">AO</div>
+          <div class="review-info">
+            <strong>Adaeze Okonkwo</strong>
+            <span>Lagos, Nigeria</span>
+          </div>
+          <div class="review-verified">&#10003; Verified</div>
+        </div>
+      </div>
+
+      <div class="review-card featured-review" data-aos="fade-up" data-aos-delay="100">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">"The Gold Elixir is absolutely divine. I was skeptical ordering online but the packaging was pristine, delivery was fast, and the scent is everything. Will order again!"</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background:linear-gradient(135deg,#8b6f3e,#c9a96e)">KC</div>
+          <div class="review-info">
+            <strong>Kingsley Chukwu</strong>
+            <span>Abuja, Nigeria</span>
+          </div>
+          <div class="review-verified">&#10003; Verified</div>
+        </div>
+      </div>
+
+      <div class="review-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">"Bought Amber Royale as a gift for my husband and he absolutely loves it. He wears it every day. This is now our go-to fragrance brand. 10/10!"</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background:linear-gradient(135deg,#c9a96e,#6b4c2a)">FE</div>
+          <div class="review-info">
+            <strong>Fatima Emeka</strong>
+            <span>Port Harcourt, Nigeria</span>
+          </div>
+          <div class="review-verified">&#10003; Verified</div>
+        </div>
+      </div>
+
+      <div class="review-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">"Saffron Kiss is intoxicating — warm, rich, and incredibly long-lasting. I spray once in the morning and people are still noticing it by evening. Pure luxury."</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background:linear-gradient(135deg,#a8844f,#dfc08a)">TO</div>
+          <div class="review-info">
+            <strong>Tobi Adekunle</strong>
+            <span>Ibadan, Nigeria</span>
+          </div>
+          <div class="review-verified">&#10003; Verified</div>
+        </div>
+      </div>
+
+      <div class="review-card" data-aos="fade-up" data-aos-delay="400">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+        <p class="review-text">"Rose Noir is a sophisticated, complex fragrance. Very impressed with the quality for the price. WhatsApp ordering was super easy, delivery came in exactly 2 days!"</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background:linear-gradient(135deg,#c9a96e,#222)">NB</div>
+          <div class="review-info">
+            <strong>Ngozi Bassey</strong>
+            <span>Enugu, Nigeria</span>
+          </div>
+          <div class="review-verified">&#10003; Verified</div>
+        </div>
+      </div>
+
+      <div class="review-card" data-aos="fade-up" data-aos-delay="500">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">"I have tried many fragrance brands. None compares to Aura Noir. The Velvet Musk is soft, elegant and long-lasting. Customer service on WhatsApp is also top-notch!"</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background:linear-gradient(135deg,#8b6f3e,#1a1a1a)">IM</div>
+          <div class="review-info">
+            <strong>Ibrahim Musa</strong>
+            <span>Kano, Nigeria</span>
+          </div>
+          <div class="review-verified">&#10003; Verified</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="reviews-stats" data-aos="fade-up" data-aos-delay="100">
+      <div class="stat-item">
+        <strong>5,000+</strong>
+        <span>Happy Customers</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <strong>4.9 / 5</strong>
+        <span>Average Rating</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <strong>98%</strong>
+        <span>Repeat Orders</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <strong>2 Days</strong>
+        <span>Delivery Nationwide</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ════ FAQ ════ -->
+<section class="section faq-section" id="faq">
+  <div class="container">
+    <div class="faq-layout">
+
+      <div class="faq-left" data-aos="fade-right">
+        <span class="section-label">FAQ</span>
+        <h2 class="section-title">Frequently Asked<br><span>Questions</span></h2>
+        <div class="divider"></div>
+        <p class="faq-intro">Everything you need to know about ordering, delivery, and our fragrances. Still have questions? Chat us on WhatsApp — we respond instantly.</p>
+        <a href="https://wa.me/2349031538922" target="_blank" class="btn btn-outline" style="margin-top:28px;gap:10px;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          Chat on WhatsApp
+        </a>
+      </div>
+
+      <div class="faq-right" data-aos="fade-left" data-aos-delay="100">
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>How do I place an order?</span><span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Simply browse our collection, add your preferred fragrances to the cart, then click "Checkout." Fill in your name, phone, and delivery address — your order will be sent directly to us via WhatsApp instantly.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>How long does delivery take?</span><span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>All orders are delivered within <strong>2 days</strong> of payment confirmation. We deliver nationwide across Nigeria — Lagos, Abuja, Port Harcourt, Kano, Enugu, and more.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>How do I pay for my order?</span><span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>After you send your order via WhatsApp, our team will respond with bank transfer or mobile payment details. Payment must be confirmed before dispatch. We accept all major Nigerian banks.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Are your fragrances 100% original?</span><span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Absolutely. Every fragrance we sell is <strong>100% authentic</strong>, sourced directly from certified luxury perfumers. We have zero tolerance for counterfeits. Your trust is our top priority.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Can I return or exchange a product?</span><span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. If your item arrives damaged or is different from what you ordered, contact us on WhatsApp within 24 hours of delivery with photos. We will arrange an exchange or full refund promptly.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Do you offer gift packaging?</span><span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes! We offer beautiful luxury gift packaging for birthdays, anniversaries, and celebrations. Simply mention it in your WhatsApp message when ordering and we will take care of it.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>How long do the fragrances last?</span><span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Our fragrances are crafted with premium concentration levels. Most last <strong>8 to 14 hours</strong> on skin, and even longer on fabric. A few sprays in the morning will carry you through the entire day.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════ CTA BANNER ════ -->
+<section class="cta-section">
+  <div class="container">
+    <h2 class="cta-title" data-aos="fade-up">Your Signature Scent<br>is <span>Waiting</span></h2>
+    <p class="cta-text" data-aos="fade-up" data-aos-delay="80">
+      Don't settle for ordinary. Wear a fragrance that commands the room and leaves an impression that lasts.
+    </p>
+    <div class="cta-buttons" data-aos="fade-up" data-aos-delay="160">
+      <a href="product.html" class="btn btn-primary">Order Now</a>
+      <a href="https://wa.me/2349031538922" target="_blank" class="btn btn-outline">Chat on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════ FOOTER ════ -->
+<footer class="footer" id="contact">
+  <div class="container">
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <div class="footer-logo">Aura<span>Noir</span></div>
+        <p class="footer-tagline">Luxury fragrances for those who demand distinction. Rare ingredients. Timeless elegance. Yours to wear.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+          <a href="https://wa.me/2349031538922" class="social-link" aria-label="WhatsApp">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Twitter">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="product.html">Shop</a></li>
+          <li><a href="#featured">Collections</a></li>
+          <li><a href="#offer">Offers</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Collections</h4>
+        <ul>
+          <li><a href="product.html">Oriental</a></li>
+          <li><a href="product.html">Woody</a></li>
+          <li><a href="product.html">Floral</a></li>
+          <li><a href="product.html">Powdery</a></li>
+          <li><a href="product.html">Limited Edition</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <div class="footer-contact-item">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.43 19.79 19.79 0 012 .82 2 2 0 014 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+          </svg>
+          <span>+234 903 153 8922</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+          <span>hello@auranoir.ng</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+          <span>Lagos &amp; Nationwide Delivery</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 <span>Aura Noir</span>. All rights reserved.</p>
+      <p>Crafted with <span>&#9829;</span> for Luxury</p>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ════ CART PANEL ════ -->
+<div class="cart-overlay" id="cart-overlay"></div>
+<aside class="cart-panel" id="cart-panel" aria-label="Shopping Cart">
+  <div class="cart-header">
+    <h3>Your <span>Cart</span></h3>
+    <button class="close-cart" id="close-cart" aria-label="Close cart">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+  </div>
+  <div class="cart-body" id="cart-body"></div>
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span class="cart-total-label">Total</span>
+      <span class="cart-total-amount" id="cart-total-amount">&#8358;0</span>
+    </div>
+    <p class="delivery-note">&#128230; Delivery: 2 days after payment confirmation.</p>
+    <button class="btn btn-primary checkout-btn-full" id="checkout-btn">Proceed to Checkout &rarr;</button>
+  </div>
+</aside>
+
+
+<!-- ════ CHECKOUT MODAL ════ -->
+<div class="modal-overlay" id="modal-overlay">
+  <div class="modal">
+    <div class="modal-top">
+      <h2 class="modal-title">Complete <span>Your Order</span></h2>
+      <button class="close-modal" id="close-modal" aria-label="Close">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <div class="modal-body">
+      <p class="modal-sub">Fill in your details below. Your order will be sent via WhatsApp for confirmation.</p>
+
+      <div class="order-summary-mini">
+        <h4>Order Summary</h4>
+        <div id="order-items-mini"></div>
+        <div class="order-total-mini">
+          <span>Total</span>
+          <strong id="order-total-mini">&#8358;0</strong>
+        </div>
+      </div>
+
+      <form id="order-form" novalidate>
+        <div class="form-group">
+          <label for="full-name">Full Name *</label>
+          <input type="text" id="full-name" placeholder="e.g. Chukwuemeka Obi" autocomplete="name">
+          <span class="error-msg" id="full-name-error">Please enter your full name</span>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number *</label>
+          <input type="tel" id="phone" placeholder="e.g. 08012345678" autocomplete="tel">
+          <span class="error-msg" id="phone-error">Please enter a valid phone number</span>
+        </div>
+        <div class="form-group">
+          <label for="location">City / State *</label>
+          <input type="text" id="location" placeholder="e.g. Lagos, Abuja, Port Harcourt">
+          <span class="error-msg" id="location-error">Please enter your city/state</span>
+        </div>
+        <div class="form-group">
+          <label for="address">Delivery Address *</label>
+          <textarea id="address" placeholder="Enter your full delivery address..." rows="3"></textarea>
+          <span class="error-msg" id="address-error">Please enter your delivery address</span>
+        </div>
+
+        <div class="modal-delivery-note">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="1" y="3" width="15" height="13"/>
+            <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+            <circle cx="5.5" cy="18.5" r="2.5"/>
+            <circle cx="18.5" cy="18.5" r="2.5"/>
+          </svg>
+          <p>&#128230; <strong>Delivery in 2 days</strong> after payment confirmation. Payment details will be sent via WhatsApp.</p>
+        </div>
+
+        <button type="button" class="btn btn-primary place-order-btn" id="place-order-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          Place Order via WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
+
+
+<!-- ════ FLOATING WHATSAPP ════ -->
+<a href="https://wa.me/2349031538922" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+  <div class="whatsapp-pulse"></div>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+
+<!-- ════ BACK TO TOP ════ -->
+<button class="back-to-top" id="back-to-top" aria-label="Back to top">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+    <polyline points="18 15 12 9 6 15"/>
+  </svg>
+</button>
+
+<!-- Toast Notifications -->
+<div class="toast-container" id="toast-container"></div>
+
+<!-- Scripts -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
